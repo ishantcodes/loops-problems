@@ -15,14 +15,12 @@ Programs I made today:
 • Reverse Multiplication Table
 
 While solving these, I practiced:
-
-for loops
-while loops
-nested loops
-conditions inside loops
-pattern printing
-logic building
-problem solving
+*for loops
+*while loops
+*nested loops
+*conditions inside loops
+*pattern printing
+*logic building
+*problem solving
 
 Still learning step by step and trying to build consistency by writing programs daily.
-
